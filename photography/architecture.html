@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Architecture — Photography Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="nav-logo">Photography Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">&larr; Home</a></li>
+        <li><a href="nature.html">Nature</a></li>
+        <li><a href="architecture.html" class="active">Architecture</a></li>
+        <li><a href="newyork.html">New York</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="lightbox" role="dialog" aria-label="Photo lightbox" aria-modal="true">
+    <button id="lightbox-close" aria-label="Close lightbox">&times;</button>
+    <img id="lightbox-img" src="" alt="lightbox image">
+  </div>
+
+  <main>
+    <div class="page-header">
+      <h1>Chinese Architecture</h1>
+      <p class="subtitle">Classical Structures · Ancient Detail · Timeless Form</p>
+      <p class="page-intro">
+        Ancient structures standing for centuries,<br>
+        when the wind passes through your eave bells,<br>
+        can you still hear the whisper of time?
+      </p>
+    </div>
+
+    <h2 class="photo-section-title">Gallery</h2>
+    <div class="hint-bar" aria-label="Interaction guide">
+      <span>Click a photo — film effect</span>
+      <span>Double-click — full screen</span>
+    </div>
+
+    <!-- 2 columns, 3 rows, all 3:4 -->
+    <section id="gallery" class="arch-grid" aria-label="Chinese architecture photography gallery">
+
+      <div class="photo-item">
+        <img src="images/arch-1.jpg"
+          srcset="images/arch-1-sm.jpg 600w, images/arch-1.jpg 1200w"
+          sizes="(max-width:600px) 100vw, 50vw"
+          width="600" height="800" alt="Chinese traditional tower on a foggy day." loading="lazy">
+        <div class="photo-caption"><span>Architecture</span></div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/arch-2.jpg"
+          srcset="images/arch-2-sm.jpg 600w, images/arch-2.jpg 1200w"
+          sizes="(max-width:600px) 100vw, 50vw"
+          width="600" height="800" alt="Chinese traditional temple with faded color." loading="lazy">
+        <div class="photo-caption"><span>Architecture</span></div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/arch-3.jpg"
+          srcset="images/arch-3-sm.jpg 600w, images/arch-3.jpg 1200w"
+          sizes="(max-width:600px) 100vw, 50vw"
+          width="600" height="800" alt="Chinese traditional temple with red leaves." loading="lazy">
+        <div class="photo-caption"><span>Architecture</span></div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/arch-4.jpg"
+          srcset="images/arch-4-sm.jpg 600w, images/arch-4.jpg 1200w"
+          sizes="(max-width:600px) 100vw, 50vw"
+          width="600" height="800" alt="Several small chinese traditional temples." loading="lazy">
+        <div class="photo-caption"><span>Architecture</span></div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/arch-5.jpg"
+          srcset="images/arch-5-sm.jpg 600w, images/arch-5.jpg 1200w"
+          sizes="(max-width:600px) 100vw, 50vw"
+          width="600" height="800" alt="Chinese traditional temple and a red lattern." loading="lazy">
+        <div class="photo-caption"><span>Architecture</span></div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/arch-6.jpg"
+          srcset="images/arch-6-sm.jpg 600w, images/arch-6.jpg 1200w"
+          sizes="(max-width:600px) 100vw, 50vw"
+          width="600" height="800" alt="Chinese traditional temple and a green pine tree." loading="lazy">
+        <div class="photo-caption"><span>Architecture</span></div>
+      </div>
+
+    </section>
+
+    <p class="back-to-top"><a href="#gallery">Back to top &uarr;</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Photography Portfolio &mdash; All photographs are original works.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

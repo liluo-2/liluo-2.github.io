@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research · Chuqiao Chen</title>
+  <meta name="description" content="Chuqiao Chen, Computer Science at NYU Shanghai. Personalized LLM and multimodal systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="site-name" href="index.html">Chuqiao Chen</a>
+    <ul class="nav-links">
+      <li><a href="index.html">About</a></li>
+      <li><a href="research.html" class="active">Research</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="honors.html">Honors</a></li>
+      <li><a href="photography/index.html">Misc</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section>
+    <h1 class="page-title">Research</h1>
+    <p class="page-intro">Personalization in LLM and multimodal systems, human-AI interaction, and evaluation from human demonstrations.</p>
+
+    <article class="entry plain">
+      <div>
+        <span class="tag-inline">2025–26</span>
+        <h3>Multimodal Personalized Review Generation</h3>
+        <div class="meta">Data Intelligence and Reasoning Lab, NYU Shanghai · advised by Prof. Qiaoyu Tan</div>
+        <p>A single LLaMA-3.1-8B checkpoint that writes personalized reviews from text-only, image-only, or image-and-text inputs, trained with mixed-scenario SFT and GRPO on a six-metric reward; +32.0% BLEU over the strongest baseline on image-and-text inputs. Along the way, a gated fusion model turned out to just average modalities (gates stuck at 0.32–0.35), and user history turned out to supply writing templates rather than product knowledge.</p>
+        <div class="links">
+          <a href="https://github.com/liluo-2/multimodal-review-generation">[Code]</a>
+          <a href="https://huggingface.co/Liluo22/mmrev-llama3.1-8b-grpo">[Model]</a>
+          <a href="https://huggingface.co/datasets/Liluo22/mmrev-data">[Dataset]</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="entry plain">
+      <div>
+        <span class="tag-inline">Under review</span>
+        <h3>Multi-Demonstration Partial-Order Benchmark for Robotic Assembly Understanding</h3>
+        <div class="meta">AI4CE Lab, New York University · advised by Prof. Chen Feng · co-author</div>
+        <p>Instead of matching a robot's assembly plan against one reference sequence, the benchmark scores it against partial orders mined from 232 demonstration videos of 74 toys, so every physically valid order counts. I rebuilt the subassemblies of 27 toys as explicit part lists and set the leveling rule that decides which alternative orders are valid.</p>
+      </div>
+    </article>
+
+    <article class="entry plain">
+      <div>
+        <span class="tag-inline">Ongoing</span>
+        <h3>Modeling and Quantifying Bidirectional Influence in Human-AI Co-Evolution</h3>
+        <div class="meta">NLP course project with Yuhan Lu and Cassandra Yang · Prof. Hua Shen</div>
+        <p>From conversations alone, can we tell how strongly the AI adapts to the user and how strongly the user adapts to the AI? We separate a user's private judgment from their public stance so agreement isn't mistaken for belief change. I run the probe and reverse-probe experiments that flip only the user's stated view.</p>
+      </div>
+    </article>
+
+    <article class="entry plain">
+      <div>
+        <span class="tag-inline">2024–25</span>
+        <h3>Graph and Language Alignment for Molecular Property Prediction</h3>
+        <div class="meta">Data Intelligence and Reasoning Lab, NYU Shanghai · advised by Prof. Qiaoyu Tan</div>
+        <p>Extended the lab's MolCA framework with task-graph in-context learning and class-balanced retrieval over look-alike molecules, raising ROC-AUC 12.8% over the single-molecule baseline.</p>
+      </div>
+    </article>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Chuqiao Chen</span>
+  <span>Last updated December 2026</span>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photography Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="nav-logo">Photography Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">&larr; Home</a></li>
+        <li><a href="nature.html">Nature</a></li>
+        <li><a href="architecture.html">Architecture</a></li>
+        <li><a href="newyork.html">New York</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+  <section class="hero">
+    <div class="hero-img-wrap" id="hero-img-wrap">
+      <img
+        src="images/hero.jpg"
+        srcset="images/hero-small.jpg 800w, images/hero.jpg 1600w"
+        sizes="100vw"
+        width="1600"
+        height="900"
+        alt="Mountains in fog — the opening image of this photography portfolio"
+      >
+    </div>
+    <div class="hero-overlay">
+      <h1 class="hero-title">Photography<br>Portfolio</h1>
+      <p class="hero-subtitle">Nature · Architecture · New York</p>
+      <p class="hero-intro">
+        Photography is how I seize beautiful moments.<br>
+        As long as there's still an urge to take photos, life is beautiful.
+      </p>
+    </div>
+  </section>
+
+    <section class="gallery-entries">
+      <p class="section-label">Explore the galleries</p>
+
+      <div class="gallery-grid">
+
+        <a href="nature.html" class="gallery-card">
+          <img
+            src="images/nature-thumb.jpg"
+            srcset="images/nature-thumb-sm.jpg 400w, images/nature-thumb.jpg 800w"
+            sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
+            width="800"
+            height="1000"
+            alt="Natural landscape — green trees in a sunny day."
+          >
+          <div class="gallery-card-info">
+            <span class="gallery-card-title">Nature</span>
+            <span class="gallery-card-count">Landscapes &amp; Wilderness</span>
+          </div>
+        </a>
+
+        <a href="architecture.html" class="gallery-card">
+          <img
+            src="images/architecture-thumb.jpg"
+            srcset="images/architecture-thumb-sm.jpg 400w, images/architecture-thumb.jpg 800w"
+            sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
+            width="800"
+            height="1000"
+            alt="Chinese classical architecture — a traditional chinese tower in a misty day."
+          >
+          <div class="gallery-card-info">
+            <span class="gallery-card-title">Architecture</span>
+            <span class="gallery-card-count">Chinese Classical Structures</span>
+          </div>
+        </a>
+
+        <a href="newyork.html" class="gallery-card">
+          <img
+            src="images/newyork-thumb.jpg"
+            srcset="images/newyork-thumb-sm.jpg 400w, images/newyork-thumb.jpg 800w"
+            sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
+            width="800"
+            height="1000"
+            alt="New York City - a church on a cloudy day."
+          >
+          <div class="gallery-card-info">
+            <span class="gallery-card-title">New York</span>
+            <span class="gallery-card-count">City &amp; Skyline</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Photography Portfolio &mdash; All photographs are original works.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature — Photography Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="nav-logo">Photography Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">&larr; Home</a></li>
+        <li><a href="nature.html" class="active">Nature</a></li>
+        <li><a href="architecture.html">Architecture</a></li>
+        <li><a href="newyork.html">New York</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="lightbox" role="dialog" aria-label="Photo lightbox" aria-modal="true">
+    <button id="lightbox-close" aria-label="Close lightbox">&times;</button>
+    <img id="lightbox-img" src="" alt="lightbox image">
+  </div>
+
+  <main>
+    <div class="page-header">
+      <h1>Natural Landscapes</h1>
+      <p class="subtitle">Wilderness · Mountains · Open Skies</p>
+      <p class="page-intro">
+        <span class="poem-line">Blue sea,</span>
+        <span class="poem-line">Blue sky,</span>
+        <span class="poem-line">Green grass,</span>
+        <span class="poem-line">Green trees.</span>
+        <span class="poem-line">Always drowning in all these shades of green and blue.</span>
+      </p>
+    </div>
+
+    <h2 class="photo-section-title">Gallery</h2>
+    <div class="hint-bar" aria-label="Interaction guide">
+      <span>Click a photo — film effect</span>
+      <span>Double-click — full screen</span>
+    </div>
+
+    <section id="gallery" class="photo-section" aria-label="Nature photography gallery">
+
+      <!-- Row 1: three portraits — 1, 2, 4 -->
+      <div class="row-3v">
+        <div class="photo-item">
+          <img src="images/nature-1.jpg"
+            srcset="images/nature-1-sm.jpg 600w, images/nature-1.jpg 1200w"
+            sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 33vw"
+            width="600" height="800" alt="White cloud, blue sky and green mountains." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+        <div class="photo-item">
+          <img src="images/nature-2.jpg"
+            srcset="images/nature-2-sm.jpg 600w, images/nature-2.jpg 1200w"
+            sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 33vw"
+            width="600" height="800" alt="Sunshine across green leaves." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+        <div class="photo-item">
+          <img src="images/nature-4.jpg"
+            srcset="images/nature-4-sm.jpg 600w, images/nature-4.jpg 1200w"
+            sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 33vw"
+            width="600" height="800" alt="Snow-capped mountains between two green pine trees." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+      </div>
+
+      <!-- Row 2: left horizontal (3) + right portrait (5) -->
+      <div class="row-lh-rv">
+        <div class="photo-item h">
+          <img src="images/nature-3.jpg"
+            srcset="images/nature-3-sm.jpg 600w, images/nature-3.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 66vw"
+            width="800" height="600" alt="A red motorcycle with grassland and fog." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+        <div class="photo-item v">
+          <img src="images/nature-5.jpg"
+            srcset="images/nature-5-sm.jpg 600w, images/nature-5.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 33vw"
+            width="600" height="800" alt="Snow-capped mountains with grassland." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+      </div>
+
+      <!-- Row 3: left portrait (8) + right horizontal (6) -->
+      <div class="row-lv-rh">
+        <div class="photo-item v">
+          <img src="images/nature-8.jpg"
+            srcset="images/nature-8-sm.jpg 600w, images/nature-8.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 33vw"
+            width="600" height="800" alt="Blue lake with blue sky." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+        <div class="photo-item h">
+          <img src="images/nature-6.jpg"
+            srcset="images/nature-6-sm.jpg 600w, images/nature-6.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 66vw"
+            width="800" height="600" alt="Two sailing boats approaching each other on the blue lake." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+      </div>
+
+      <!-- Row 4: left portrait (9) + right horizontal (7) -->
+      <div class="row-lv-rh">
+        <div class="photo-item v">
+          <img src="images/nature-9.jpg"
+            srcset="images/nature-9-sm.jpg 600w, images/nature-9.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 33vw"
+            width="600" height="800" alt="Blue lake with blue sky, but brighter version." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+        <div class="photo-item h">
+          <img src="images/nature-7.jpg"
+            srcset="images/nature-7-sm.jpg 600w, images/nature-7.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 66vw"
+            width="800" height="600" alt="Two sailing boats approaching each other on the blue lake, but brighter version." loading="lazy">
+          <div class="photo-caption"><span>Landscape — Edited</span></div>
+        </div>
+      </div>
+
+      <!-- Row 5: left horizontal (13) + right portrait (10) -->
+      <div class="row-lh-rv">
+        <div class="photo-item h">
+          <img src="images/nature-13.jpg"
+            srcset="images/nature-13-sm.jpg 600w, images/nature-13.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 66vw"
+            width="800" height="600" alt="Reeds near the lake." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+        <div class="photo-item v">
+          <img src="images/nature-10.jpg"
+            srcset="images/nature-10-sm.jpg 600w, images/nature-10.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 33vw"
+            width="600" height="800" alt="Blue sky with piles of stones." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+      </div>
+
+      <!-- Row 6: left horizontal (14) + right portrait (12) -->
+      <div class="row-lh-rv">
+        <div class="photo-item h">
+          <img src="images/nature-14.jpg"
+            srcset="images/nature-14-sm.jpg 600w, images/nature-14.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 66vw"
+            width="800" height="600" alt="Reeds near the lake in the blue version." loading="lazy">
+          <div class="photo-caption"><span>Landscape — Edited</span></div>
+        </div>
+        <div class="photo-item v">
+          <img src="images/nature-12.jpg"
+            srcset="images/nature-12-sm.jpg 600w, images/nature-12.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 33vw"
+            width="600" height="800" alt="Green trees on a sunny day." loading="lazy">
+          <div class="photo-caption"><span>Landscape</span></div>
+        </div>
+      </div>
+
+    </section>
+
+    <p class="back-to-top"><a href="#gallery">Back to top &uarr;</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Photography Portfolio &mdash; All photographs are original works.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

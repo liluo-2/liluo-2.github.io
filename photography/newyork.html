@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New York — Photography Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="nav-logo">Photography Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">&larr; Home</a></li>
+        <li><a href="nature.html">Nature</a></li>
+        <li><a href="architecture.html">Architecture</a></li>
+        <li><a href="newyork.html" class="active">New York</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="lightbox" role="dialog" aria-label="Photo lightbox" aria-modal="true">
+    <button id="lightbox-close" aria-label="Close lightbox">&times;</button>
+    <img id="lightbox-img" src="" alt="lightbox image">
+  </div>
+
+  <main>
+    <div class="page-header">
+      <h1>New York</h1>
+      <p class="subtitle">Skyline · Streets · City Light</p>
+      <p class="page-intro">
+        Something old,<br>
+        something new,<br>
+        something borrowed,<br>
+        something blue.
+      </p>
+    </div>
+
+    <h2 class="photo-section-title">Gallery</h2>
+    <div class="hint-bar" aria-label="Interaction guide">
+      <span>Click a photo — film effect</span>
+      <span>Double-click — full screen</span>
+    </div>
+
+    <section id="gallery" class="photo-section" aria-label="New York City photography gallery">
+
+      <!-- Rows 1+2: big left (nyc-1) + right stack (nyc-2 top, nyc-3 bottom) -->
+      <div class="row-big-2v">
+        <div class="photo-item big">
+          <img src="images/nyc-1.jpg"
+            srcset="images/nyc-1-sm.jpg 600w, images/nyc-1.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 66vw"
+            width="600" height="800" alt="A church with a road sign." loading="lazy">
+          <div class="photo-caption"><span>New York</span></div>
+        </div>
+        <div class="right-stack">
+          <div class="photo-item">
+            <img src="images/nyc-2.jpg"
+              srcset="images/nyc-2-sm.jpg 600w, images/nyc-2.jpg 1200w"
+              sizes="(max-width:600px) 100vw, 33vw"
+              width="600" height="800" alt="A building under sunset." loading="lazy">
+            <div class="photo-caption"><span>New York</span></div>
+          </div>
+          <div class="photo-item">
+            <img src="images/nyc-3.jpg"
+              srcset="images/nyc-3-sm.jpg 600w, images/nyc-3.jpg 1200w"
+              sizes="(max-width:600px) 100vw, 33vw"
+              width="600" height="800" alt="Buildings with the blue sky and a very small plane in the middle." loading="lazy">
+            <div class="photo-caption"><span>New York</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 3: three portraits — 4, 5, 6 -->
+      <div class="row-3v">
+        <div class="photo-item">
+          <img src="images/nyc-4.jpg"
+            srcset="images/nyc-4-sm.jpg 600w, images/nyc-4.jpg 1200w"
+            sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 33vw"
+            width="600" height="800" alt="A person walking by the wall." loading="lazy">
+          <div class="photo-caption"><span>New York</span></div>
+        </div>
+        <div class="photo-item">
+          <img src="images/nyc-5.jpg"
+            srcset="images/nyc-5-sm.jpg 600w, images/nyc-5.jpg 1200w"
+            sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 33vw"
+            width="600" height="800" alt="Red leaves surrounding a church." loading="lazy">
+          <div class="photo-caption"><span>New York</span></div>
+        </div>
+        <div class="photo-item">
+          <img src="images/nyc-6.jpg"
+            srcset="images/nyc-6-sm.jpg 600w, images/nyc-6.jpg 1200w"
+            sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 33vw"
+            width="600" height="800" alt="Worm-hole-like roof in a museum." loading="lazy">
+          <div class="photo-caption"><span>New York</span></div>
+        </div>
+      </div>
+
+      <!-- Rows 4+5: big left (nyc-7) + right stack (nyc-8 top, nyc-9 bottom) -->
+      <div class="row-big-2v">
+        <div class="photo-item big">
+          <img src="images/nyc-7.jpg"
+            srcset="images/nyc-7-sm.jpg 600w, images/nyc-7.jpg 1200w"
+            sizes="(max-width:600px) 100vw, 66vw"
+            width="600" height="800" alt="A statue that is thinking in deep." loading="lazy">
+          <div class="photo-caption"><span>New York</span></div>
+        </div>
+        <div class="right-stack">
+          <div class="photo-item">
+            <img src="images/nyc-8.jpg"
+              srcset="images/nyc-8-sm.jpg 600w, images/nyc-8.jpg 1200w"
+              sizes="(max-width:600px) 100vw, 33vw"
+              width="600" height="800" alt="Stairs with the moon." loading="lazy">
+            <div class="photo-caption"><span>New York</span></div>
+          </div>
+          <div class="photo-item">
+            <img src="images/nyc-9.jpg"
+              srcset="images/nyc-9-sm.jpg 600w, images/nyc-9.jpg 1200w"
+              sizes="(max-width:600px) 100vw, 33vw"
+              width="600" height="800" alt="Stairs with the moon, but a pink-color version." loading="lazy">
+            <div class="photo-caption"><span>New York — Edited</span></div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <p class="back-to-top"><a href="#gallery">Back to top &uarr;</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Photography Portfolio &mdash; All photographs are original works.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience · Chuqiao Chen</title>
+  <meta name="description" content="Chuqiao Chen, Computer Science at NYU Shanghai. Personalized LLM and multimodal systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="site-name" href="index.html">Chuqiao Chen</a>
+    <ul class="nav-links">
+      <li><a href="index.html">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="experience.html" class="active">Experience</a></li>
+      <li><a href="honors.html">Honors</a></li>
+      <li><a href="photography/index.html">Misc</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section>
+    <h1 class="page-title">Experience</h1>
+    <p class="page-intro">Full-time internship building and deploying LLM and ML systems for internal teams.</p>
+
+    <div class="job-head">
+      <h3>Shengqu Games, AI Implementation Center</h3>
+      <span class="dates">Jun – Aug 2026</span>
+    </div>
+    <p class="role">AI Development Intern · Shanghai, China</p>
+
+    <div class="project">
+      <h4>AI Studio 2.0: making an enterprise agent work for people unprompted</h4>
+      <p class="stack">DeerFlow, LangGraph, PostgreSQL, Feishu</p>
+      <p>The company’s agent platform only acted when someone asked it to. With the team, I built a nightly pipeline that reads each person’s Feishu group chats, finds the work they owe (requests where they were @-mentioned, their own commitments, decisions to follow up, deadlines and blockers) and quotes the original message as evidence for every task. An LLM then plays the user: it hands each task to the agent in that person’s voice and keeps following up until a deliverable exists and passes a check, such as a real .pptx for a slide request. Tasks are ordered by dependency and capped at 30 minutes each within a 4-hour nightly budget.</p>
+      <p>In the internal beta, the pipeline served over 150 people across the tech, art and game-design departments and generated about 80 tasks a night, with results waiting in each person’s workspace the next morning.</p>
+      <p>I also co-designed the platform’s long-term memory: a user profile, project experience and session context, where an LLM decides what is worth remembering and writes nothing when unsure, so one noisy chat cannot pollute a profile. I connected it by taking over the framework’s three memory entry points instead of editing its source, which kept the team able to pull upstream updates, and moved database work to a dedicated background thread after finding that the framework’s synchronous hooks clashed with our async database. Users are hash-bucketed, so the new memory rolled out to 5% first and can be switched back in one step.</p>
+    </div>
+
+    <div class="project">
+      <h4>Adaptive difficulty from real-time cheat and churn detection</h4>
+      <p class="stack">PyTorch, ONNX, TVM, C++, Godot</p>
+      <p>A survival-shooter demo samples 16 behavior features from each player ten times a second and asks two models about them every five seconds: a 1D-CNN that spots cheating and a GRU that predicts when a player is about to quit. The game reacts per player, adding protection as churn risk rises and pressure when cheating is detected, so difficulty follows the person rather than a fixed curve. The demo runs on PC, Android and Web.</p>
+      <p>I trained both models on real replays mixed with synthetic stealthy cheats, hard negatives and gradual fatigue, and set the cheat threshold by how many false bans we could tolerate rather than at 0.5. On about 15,000 real match windows the detector reached ROC-AUC 0.999 with 95.4% recall at a 0.41% false-positive rate.</p>
+      <p>On the serving side, I co-developed the TVM inference gateway with 50 ms micro-batching, backpressure and two worker processes, cutting a 1,000-player batch from over 22 s to under 5 s. We also built a C++ sandbox of 5,000 simulated players where a PPO-trained red team keeps adjusting how stealthy it cheats; against it, the detector held ROC-AUC 0.965 and 76.4% recall at a 0.47% false-positive rate.</p>
+    </div>
+
+    <div class="project">
+      <h4>Game ecosystem telemetry and analytics</h4>
+      <p class="stack">C++17, TimescaleDB, Nginx, Hermes agent</p>
+      <p>Instead of logging every player event, each game server now summarizes 16 ecosystem metrics, such as combat rate, team-play rate, map crowding and wealth inequality, and sends one small snapshot per minute, about 1/50 of the data. I co-developed the C++17 services behind it: a signed, rate-limited ingestion gateway, a plug-in preprocessing pipeline, a persistence service on four minute-level TimescaleDB tables with read-write splitting and idempotent writes, and a unified gateway that tracks service health.</p>
+      <p>Our first load test plateaued early; I traced the ceiling to the Python GIL in the load generator and spread it across five machines, after which the gateway sustained 5,000 simulated servers at about 70% CPU with nearly every request succeeding.</p>
+      <p>I then gave game designers an AI agent with custom analysis skills so they could ask questions in plain language instead of writing SQL. It surfaced that team play explains 42.2% of retention swings but its effect turns negative after about 20 minutes, a reversal hourly reports average away, and that quest participation drops as wealth concentrates, making it a cheap early signal of economic imbalance.</p>
+    </div>
+
+    <div class="project">
+      <h4>LLM hiring analytics</h4>
+      <p class="stack">Qwen3, Django, React, TypeScript, Moka ATS</p>
+      <p>HR had to merge feedback from several interviewers by hand for every role. With the team, I built an app that pulls candidates from the company’s applicant tracking system and turns interviews into a hiring team’s shared view of each role: where candidates fall short, an updated job description and a clearer talent profile.</p>
+      <p>I designed its map-reduce-generate pipeline around HR’s main worry, invented numbers. The LLM reads each candidate’s transcript and résumé and must quote the transcript for every judgment, all statistics are computed in code, and only then does the model write the report. The app covered 30+ roles and about 1,600 candidates, at roughly a minute per candidate, and HR kept using it.</p>
+    </div>
+
+    <p class="note">Internal projects; code is not public.</p>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Chuqiao Chen</span>
+  <span>Last updated December 2026</span>
+</footer>
+
+</body>
+</html>
